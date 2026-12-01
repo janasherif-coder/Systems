@@ -1,8 +1,8 @@
 # 💻 C++ Management Systems
 
-A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains three independent projects: a Library Management System, a Student Management System, and a Hospital Management System.
+A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains four independent projects: a Library Management System, a Student Management System, a Hospital Management System, and an Inventory Management System.
 
-All three projects focus on applying OOP concepts to build organized, interactive, and functional applications.
+All four projects focus on applying OOP concepts to build organized, interactive, and functional applications.
 
 ---
 
@@ -70,6 +70,27 @@ A console-based application designed to manage patient records and assign doctor
 
 ---
 
+## 📦 4. Inventory Management System
+
+A console-based application designed to manage inventory items, track stock quantities, and calculate the total value of available stock.
+
+### ✨ Features
+- Add and remove inventory items.
+- Update item quantities.
+- Validate stock quantities to prevent negative values.
+- Search for items by name.
+- Display all inventory items with their quantities and unit prices.
+- Calculate the total value of the inventory.
+
+### 🧩 OOP Concepts Applied
+- Classes and Objects.
+- Encapsulation.
+- Constructors.
+- Getters and Member Functions.
+- Dynamic Arrays using STL Vectors.
+
+---
+
 ## 🛠️ Technologies Used
 
 - **Language:** C++
@@ -101,6 +122,12 @@ g++ main.cpp student.cpp -o student
 g++ main.cpp patient.cpp doctor.cpp hospital.cpp -o hospital
 ```
 
+### Inventory Management System
+
+```bash
+g++ main.cpp Item.cpp -o inventory
+```
+
 Run the generated executable:
 
 **Windows:**
@@ -113,6 +140,9 @@ Run the generated executable:
 ```bash
 .\hospital.exe
 ```
+```bash
+.\inventory.exe
+```
 
 **Linux / macOS:**
 ```bash
@@ -123,6 +153,9 @@ Run the generated executable:
 ```
 ```bash
 ./hospital
+```
+```bash
+./inventory
 ```
 
 > **Note:** Compile each project from its respective directory to avoid conflicts between the different `main.cpp` files.
