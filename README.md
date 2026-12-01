@@ -1,8 +1,8 @@
 # 💻 C++ Management Systems
 
-A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains two independent projects: a Library Management System and a Student Management System.
+A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains three independent projects: a Library Management System, a Student Management System, and a Hospital Management System.
 
-Both projects focus on applying OOP concepts to build organized, interactive, and functional applications.
+All three projects focus on applying OOP concepts to build organized, interactive, and functional applications.
 
 ---
 
@@ -48,6 +48,28 @@ A console-based application designed to manage student records and their enrolle
 
 ---
 
+## 🏥 3. Hospital Management System
+
+A console-based application designed to manage patient records and assign doctors.
+
+### ✨ Features
+- Add new patients using their name and age.
+- Assign doctors to patients from a predefined doctors list.
+- Search for patients by name.
+- Display all registered patients and their assigned doctors.
+- Display the available doctors.
+
+### 🧩 OOP Concepts Applied
+- Classes and Objects.
+- Encapsulation.
+- Constructors.
+- Member Functions.
+- Composition.
+- Pointers.
+- Dynamic Arrays using STL Vectors.
+
+---
+
 ## 🛠️ Technologies Used
 
 - **Language:** C++
@@ -73,27 +95,37 @@ g++ main.cpp book.cpp member.cpp library.cpp -o library
 g++ main.cpp student.cpp -o student
 ```
 
+### Hospital Management System
+
+```bash
+g++ main.cpp patient.cpp doctor.cpp hospital.cpp -o hospital
+```
+
 Run the generated executable:
 
 **Windows:**
 ```bash
 .\library.exe
 ```
-or
 ```bash
 .\student.exe
+```
+```bash
+.\hospital.exe
 ```
 
 **Linux / macOS:**
 ```bash
 ./library
 ```
-or
 ```bash
 ./student
 ```
+```bash
+./hospital
+```
 
-> **Note:** Compile each project from its respective directory to avoid conflicts between the two `main.cpp` files.
+> **Note:** Compile each project from its respective directory to avoid conflicts between the different `main.cpp` files.
 
 ---
 
