@@ -59,17 +59,52 @@ void RecordGrade(vector<student>& students){
     cout << "Student ID not found!" << endl;
 }
 
+void displayClassReport(vector<student>& students) {
+    if (students.empty()) {
+        cout << "No students have been added yet!" << endl;
+        return;
+    }
+
+    double total = 0;
+    double highest = students[0].calculateAverage();
+    double lowest = students[0].calculateAverage();
+
+    for (int i = 0; i < students.size(); i++) {
+        double average = students[i].calculateAverage();
+
+        total += average;
+
+        if (average > highest)
+            highest = average;
+
+        if (average < lowest)
+            lowest = average;
+    }
+
+    cout << "\n===== Whole Class Report =====" << endl;
+    cout << "Number of Students: " << students.size() << endl;
+    cout << "Class Average: " << total / students.size() << endl;
+    cout << "Highest Student Average: " << highest << endl;
+    cout << "Lowest Student Average: " << lowest << endl;
+    cout << "==============================" << endl;
+}
+
 void displayReport(vector<student>& students) {
     if (students.empty()) {
         cout << "No students have been added yet!" << endl;
         return;
     }
 
+    cout << "\n===== Individual Student Reports =====\n";
+
     for (int i = 0; i < students.size(); i++) {
         students[i].displayStudent();
         cout << "------------------------" << endl;
     }
+
+    displayClassReport(students);
 }
+
 
 
 void removeStudentMenu(vector<student>& students) {
