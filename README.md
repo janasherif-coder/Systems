@@ -1,8 +1,8 @@
 # 💻 C++ Management Systems
 
-A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains four independent projects: a Library Management System, a Student Management System, a Hospital Management System, and an Inventory Management System.
+A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains five independent projects: a Library Management System, a Student Management System, a Hospital Management System, an Inventory Management System, and a Student Grades System.
 
-All four projects focus on applying OOP concepts to build organized, interactive, and functional applications.
+All five projects focus on applying OOP concepts to build organized, interactive, and functional applications.
 
 ---
 
@@ -91,6 +91,25 @@ A console-based application designed to manage inventory items, track stock quan
 
 ---
 
+## 📊 5. Student Grades System
+
+A console-based application designed to manage student records, record subject grades, and generate student performance reports.
+
+### ✨ Features
+- Add new students using their name and ID.
+- Record grades for different subjects.
+- Display student reports.
+- Calculate and display the average grade.
+
+### 🧩 OOP Concepts Applied
+- Classes and Objects.
+- Encapsulation.
+- Constructors.
+- Member Functions.
+- Dynamic Arrays using STL Vectors.
+
+---
+
 ## 🛠️ Technologies Used
 
 - **Language:** C++
@@ -128,37 +147,33 @@ g++ main.cpp patient.cpp doctor.cpp hospital.cpp -o hospital
 g++ main.cpp Item.cpp -o inventory
 ```
 
+### Student Grades System
+
+```bash
+g++ main.cpp student.cpp -o grades
+```
+
 Run the generated executable:
 
 **Windows:**
 ```bash
 .\library.exe
-```
-```bash
 .\student.exe
-```
-```bash
 .\hospital.exe
-```
-```bash
 .\inventory.exe
+.\grades.exe
 ```
 
 **Linux / macOS:**
 ```bash
 ./library
-```
-```bash
 ./student
-```
-```bash
 ./hospital
-```
-```bash
 ./inventory
+./grades
 ```
 
-> **Note:** Compile each project from its respective directory to avoid conflicts between the different `main.cpp` files.
+> **Note:** Compile each project from its respective directory to avoid conflicts between the different `main.cpp` files. Adjust source filenames if they differ in your project.
 
 ---
 
