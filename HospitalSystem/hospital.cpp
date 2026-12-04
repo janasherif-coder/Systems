@@ -11,6 +11,15 @@ void hospital::addPatient(const patient& p){
     patients.push_back(p);
 }
 
+patient* hospital::searchPatient(const string& name){
+    for(int i = 0; i < patients.size(); i++){
+        if(patients[i].getname() == name){
+            return &patients[i];
+        }
+    }
+    return nullptr;
+}
+
 void hospital::assignDoctor(const string& patientName, int doctorIndex){
     patient* p = searchPatient(patientName);
     if(p != nullptr && doctorIndex >= 0 && doctorIndex < doctors.size()){
@@ -20,15 +29,6 @@ void hospital::assignDoctor(const string& patientName, int doctorIndex){
     else{
         cout << "Invalid patient name or doctor index!" << endl;
     }
-}
-
-patient* hospital::searchPatient(const string& name){
-    for(int i = 0; i < patients.size(); i++){
-        if(patients[i].getname() == name){
-            return &patients[i];
-        }
-    }
-    return nullptr;
 }
 
 void hospital::displayAllPatients(){
