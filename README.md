@@ -1,8 +1,8 @@
 # 💻 C++ Management Systems
 
-A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains five independent projects: a Library Management System, a Student Management System, a Hospital Management System, an Inventory Management System, and a Student Grades System.
+A collection of console-based management systems developed using **C++ and Object-Oriented Programming (OOP)**. This repository contains six independent projects: a Library Management System, a Student Management System, a Hospital Management System, an Inventory Management System, a Student Grades System, and a Bank System.
 
-All five projects focus on applying OOP concepts to build organized, interactive, and functional applications.
+All six projects focus on applying OOP concepts to build organized, interactive, and functional applications.
 
 ---
 
@@ -110,6 +110,28 @@ A console-based application designed to manage student records, record subject g
 
 ---
 
+## 🏦 6. Bank System
+
+A console-based application designed to manage a bank account and handle basic financial transactions.
+
+### ✨ Features
+- Create an account using the account holder's name and initial balance.
+- Deposit money into the account.
+- Withdraw money from the account.
+- Validate deposit and withdrawal amounts.
+- Prevent withdrawals that exceed the current balance.
+- Display account holder information and current balance.
+
+### 🧩 OOP Concepts Applied
+- Classes and Objects.
+- Encapsulation.
+- Constructors.
+- Default Arguments.
+- Member Functions.
+- Conditional Statements.
+
+---
+
 ## 🛠️ Technologies Used
 
 - **Language:** C++
@@ -153,6 +175,12 @@ g++ main.cpp Item.cpp -o inventory
 g++ main.cpp student.cpp -o grades
 ```
 
+### Bank System
+
+```bash
+g++ main.cpp account.cpp -o bank
+```
+
 Run the generated executable:
 
 **Windows:**
@@ -162,6 +190,7 @@ Run the generated executable:
 .\hospital.exe
 .\inventory.exe
 .\grades.exe
+.\bank.exe
 ```
 
 **Linux / macOS:**
@@ -171,6 +200,7 @@ Run the generated executable:
 ./hospital
 ./inventory
 ./grades
+./bank
 ```
 
 > **Note:** Compile each project from its respective directory to avoid conflicts between the different `main.cpp` files. Adjust source filenames if they differ in your project.
